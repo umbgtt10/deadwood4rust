@@ -17,6 +17,19 @@ subcommand, and `deadwood4rust-core`, the library it will be built from.
 Neither checks anything yet, and the subcommand fails on purpose, so no gate can
 take it for a pass.
 
+## Design
+
+[`docs/DESIGN.md`](docs/DESIGN.md) says what it finds, why nothing else does, how
+it resolves references and reads consumers, and what it costs, measured;
+[`docs/ADRs/`](docs/ADRs/README.md) holds the decisions. The design is proposed,
+with decisions open.
+
+## The name
+
+Deadwood is what a tree still carries and no longer lives by: the branches that
+cost weight and bear nothing. The tool names what the code is and what to do
+with it -- cut it, or graft it back where something needs it.
+
 ## Licence
 
 MIT -- see [`LICENSE`](LICENSE).
