@@ -1,0 +1,16 @@
+[package]
+name = "deadwood4rust-core"
+description = "The judgement behind cargo-deadwood4rust: which public functions of a Rust workspace only its tests call, from the references a semantic index resolves. In development: this release reserves the name."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+readme = "../README.md"
+keywords = ["dead-code", "tests", "static-analysis", "refactoring", "ci"]
+categories = ["development-tools"]
+
+[lib]
+name = "deadwood4rust"
+path = "src/lib.rs"
